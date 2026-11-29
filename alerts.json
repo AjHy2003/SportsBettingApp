@@ -1,10 +1,4 @@
 {
- "ncaaf:401856872:spread:A:move": {
-  "level": "move",
-  "why": "now +8.5",
-  "at": "2026-11-21T21:41:00.957Z",
-  "start": "2026-11-22T02:00Z"
- },
  "ncaab:401917541:spread:A:move": {
   "level": "move",
   "why": "now -7.5",
