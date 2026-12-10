@@ -1,10 +1,4 @@
 {
- "ncaab:401919810:spread:B:move": {
-  "level": "move",
-  "why": "now +1.5",
-  "at": "2026-12-02T21:45:14.116Z",
-  "start": "2026-12-03T00:00Z"
- },
  "ncaaf:401869542:total:A:move": {
   "level": "move",
   "why": "total now 55.5",
