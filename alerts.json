@@ -1,10 +1,4 @@
 {
- "nba:401910148:spread:B:move": {
-  "level": "move",
-  "why": "now +7.5",
-  "at": "2026-12-19T23:07:05.427Z",
-  "start": "2026-12-20T02:00Z"
- },
  "nfl:401873132:ml:B:move": {
   "level": "move",
   "why": "now +175",
